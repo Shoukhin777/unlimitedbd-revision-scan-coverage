@@ -1,0 +1,163 @@
+[
+  [
+    {
+      "inventory": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "scans": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "verified": true,
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "complete": true
+    }
+  ],
+  [
+    {
+      "inventory": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "scans": []
+    },
+    {
+      "missing": [
+        "a"
+      ],
+      "complete": false
+    }
+  ],
+  [
+    {
+      "inventory": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "scans": [
+        {
+          "id": "a",
+          "revision": "r2",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "verified": true,
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "changed": [
+        "a"
+      ]
+    }
+  ],
+  [
+    {
+      "inventory": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "scans": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+          "verified": true,
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "changed": [
+        "a"
+      ]
+    }
+  ],
+  [
+    {
+      "inventory": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "scans": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "verified": true,
+          "decoded": false
+        }
+      ]
+    },
+    {
+      "unverified": [
+        "a"
+      ]
+    }
+  ],
+  [
+    {
+      "inventory": [],
+      "scans": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "verified": true,
+          "decoded": true
+        }
+      ]
+    },
+    {
+      "extra": [
+        "a"
+      ]
+    }
+  ],
+  [
+    {
+      "inventory": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        }
+      ],
+      "scans": [
+        {
+          "id": "a",
+          "revision": "r1",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "verified": true,
+          "decoded": true
+        }
+      ]
+    },
+    null
+  ]
+]

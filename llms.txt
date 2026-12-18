@@ -1,0 +1,11 @@
+# Revision Scan Coverage
+
+> Compare a declared work inventory against independently verified scan receipts by exact job, revision and SHA-256 identity.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Does not decode media or verify file bytes itself. Receipts must be produced by trusted independent analyzers; no publication decision.
